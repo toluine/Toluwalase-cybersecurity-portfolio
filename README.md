@@ -4,7 +4,9 @@
 </a>
 
 
-I am a cybersecurity analyst with a strong focus on Security Operations Center (SOC) operations, threat detection, and incident response. I have hands-on experience building security labs, analyzing system logs, and identifying vulnerabilities using tools such as Splunk, Wireshark, and Nessus. I am passionate about strengthening system security, detecting cyber threats, and mentoring aspiring cybersecurity professionals through practical training and real-world simulations.
+I'm a cybersecurity professional passionate about solving complex problems and keeping people safe online. My journey started in networking, setting up routers, switches, and surveillance systems, which taught me how systems connect and where they're vulnerable. Building web interfaces with React and Bootstrap later showed me the importance of secure coding.
+I protect systems end-to-end: hardening devices, configuring firewalls, running a personal SOC lab, building incident response plans, conducting phishing simulations, and managing vulnerabilities with Splunk, Nessus, OpenVAS, Pentest-Tool, and Nmap. I'm currently expanding into cloud security, working toward the Microsoft AZ-500: Azure Security Technologies certification to strengthen my ability to secure cloud identities, networks, and workloads.
+I hold CompTIA Security+, Deloitte Cyber Job Certification, and Mastercard Cybersecurity Internship Certification. I believe security should be both strong and practical and supporting business objectives, not hindering them.
 
 ## Objective
 
