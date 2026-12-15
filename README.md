@@ -19,7 +19,7 @@ To obtain a SOC Analyst position where I can apply my skills in threat detection
 |-----------------------------------------------|----------------------------|
 | Managing Microsoft Entra ID Users Groups and Resource Permissions          | <a href="https://scribehow.com/o/9eJH4mCTSHOLlms2gq415w/viewer/Managing_Microsoft_Entra_ID_Users_Groups_and_Resource_Permissions__c_T4RGH0TOquUD-DMdg5CA">Open Project </a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://docs.google.com/document/d/10WarJvjCo22I99JpRYnw2jIHKNvHqHLBq2OSJ9mNl1s/edit?usp=sharing">Detection Lab</a>|
-| Forensic Analyst      |<a href="https://docs.google.com/document/d/1EsrdFroJlk040xJ9xl1On-7oP_VL4p9JEsd-FoOTKpA/edit?usp=sharing">Detection Lab</a>|
+| Forensic Analyst      |<a href="https://docs.google.com/document/d/1EsrdFroJlk040xJ9xl1On-7oP_VL4p9JEsd-FoOTKpA/edit?usp=sharing"> Open Project </a>|
 | Incident Response Planning and Execution      | SOC Automation Lab|
 | Case Management with TheHive                  | SOC Automation Lab|
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab|
